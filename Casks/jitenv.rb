@@ -1,13 +1,13 @@
 cask "jitenv" do
-  version "0.14.0"
+  version "0.14.1"
 
   on_arm do
-    url "https://github.com/Galvill/jitenv/releases/download/v0.14.0/jitenv_0.14.0_darwin_arm64.tar.gz"
-    sha256 "cdea6cb5974ca710c199aa8168c5ec6194935510737a52465709c5f0d5fea8a3"
+    url "https://github.com/Galvill/jitenv/releases/download/v0.14.1/jitenv_0.14.1_darwin_arm64.tar.gz"
+    sha256 "e68a086b5a855a7ab9eee9e73ed4cbb17a1e7c5ad83c76d930542cd2692752f5"
   end
   on_intel do
-    url "https://github.com/Galvill/jitenv/releases/download/v0.14.0/jitenv_0.14.0_darwin_amd64.tar.gz"
-    sha256 "bb35a7289d3dde8434d4b1e64123c046abdba9b5608a9d43f3d723089f96beee"
+    url "https://github.com/Galvill/jitenv/releases/download/v0.14.1/jitenv_0.14.1_darwin_amd64.tar.gz"
+    sha256 "7238a67d8ba201d3951c0e4cd4c073ba5f9a39b3f2a77c5451d1f521116fe6d7"
   end
 
   name "jitenv"
